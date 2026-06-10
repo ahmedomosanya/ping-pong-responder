@@ -1,0 +1,13 @@
+{
+  "name": "ping-pong-responder",
+  "version": "0.1.0",
+  "description": "A tiny NATS request-reply demo: a responder answers ping with pong + a dice roll, a requester asks and prints the reply.",
+  "type": "module",
+  "scripts": {
+    "responder": "node responder.js",
+    "ping": "node requester.js"
+  },
+  "dependencies": {
+    "nats": "^2.28.2"
+  }
+}
